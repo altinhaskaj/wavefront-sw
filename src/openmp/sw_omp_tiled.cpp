@@ -17,6 +17,52 @@ static bool better(const Best& a, const Best& b) {
     return a.j < b.j;
 }
 
+// Computes one tile. The hot loop works only on local variables, so the
+// compiler can keep them in CPU registers.
+static void compute_tile(const char* A, const char* B, const Params p,
+                         int i0, int i1, int j0, int j1,
+                         int* row, int* col, int& corner,
+                         Best& best, uint32_t& checksum) {
+    int diag_start = corner;               // H[i0-1][j0-1]
+    uint32_t sum = 0;
+    Best local = best;
+
+    for (int i = i0; i <= i1; i++) {
+        const char a = A[i];
+        int left = col[i];                 // H[i][j0-1]
+        int diag = diag_start;             // H[i-1][j0-1]
+        diag_start = left;                 // for the next row
+        int row_max = 0;                   // largest value in this row
+
+        for (int j = j0; j <= j1; j++) {
+            const int up = row[j];         // H[i-1][j]
+            const int score = (a == B[j]) ? p.match : p.mismatch;
+            int h = 0;
+            h = std::max(h, diag + score);
+            h = std::max(h, up + p.gap);
+            h = std::max(h, left + p.gap);
+
+            row[j] = h;
+            diag = up;
+            left = h;
+
+            sum += (uint32_t)h;
+            row_max = std::max(row_max, h);
+        }
+        // Search for the position only if this row can beat the best so far.
+        if (row_max > 0 && row_max >= local.score) {
+            int j = j0;
+            while (row[j] != row_max) j++;  // first column holding row_max
+            const Best cell = {row_max, i, j};
+            if (better(cell, local)) local = cell;
+        }
+        col[i] = left;                     // H[i][j1]
+    }
+    corner = row[j1];                      // H[i1][j1]
+    best = local;
+    checksum += sum;
+}
+
 int main(int argc, char** argv) {
     if (argc != 5) {
         std::fprintf(stderr, "Usage: %s N M ID T\n", argv[0]);
@@ -66,34 +112,8 @@ int main(int argc, char** argv) {
                 const int j1 = (tj == TJ - 1) ? M : j0 + T - 1;  // may be smaller
 
                 const int k = ti - tj + (TJ - 1);
-                int diag_start = corner[k];        // H[i0-1][j0-1]
-
-                for (int i = i0; i <= i1; i++) {
-                    int left = col[i];             // H[i][j0-1]
-                    int diag = diag_start;         // H[i-1][j0-1]
-                    diag_start = left;             // for the next row
-
-                    for (int j = j0; j <= j1; j++) {
-                        const int up = row[j];     // H[i-1][j]
-                        const int score = (A[i] == B[j]) ? p.match : p.mismatch;
-                        int h = 0;
-                        h = std::max(h, diag + score);
-                        h = std::max(h, up + p.gap);
-                        h = std::max(h, left + p.gap);
-
-                        row[j] = h;
-                        diag = up;
-                        left = h;
-
-                        checksum += (uint32_t)h;
-                        if (h > 0 && h >= local.score) {
-                            const Best cell = {h, i, j};
-                            if (better(cell, local)) local = cell;
-                        }
-                    }
-                    col[i] = left;                 // H[i][j1]
-                }
-                corner[k] = row[j1];               // H[i1][j1]
+                compute_tile(A.data(), B.data(), p, i0, i1, j0, j1,
+                             row.data(), col.data(), corner[k], local, checksum);
             }   // implicit barrier: the tile diagonal is finished
         }
 

@@ -1,0 +1,2 @@
+version,threads,tile,median_seconds,speedup,gcups
+seq,1,-,2.388000,1.00,0.670

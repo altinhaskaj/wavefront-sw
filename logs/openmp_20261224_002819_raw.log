@@ -1,0 +1,13 @@
+date: Thu, Dec 24, 2026 12:28:19 AM
+system: MINGW64_NT-10.0-26300 Altin 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
+logical processors: 16
+13th Gen Intel(R) Core(TM) i7-13620H
+34037686272
+g++.exe (Rev4, Built by MSYS2 project) 16.2.0
+flags: -O3 -Wall -Wextra -fopenmp
+N=40000 M=40000 ID=2 runs=5 best_tile=1024
+seq threads=1 tile=- run=1 best=42 i=4956 j=24364 checksum=2531656974 time=6.157000
+seq threads=1 tile=- run=2 best=42 i=4956 j=24364 checksum=2531656974 time=2.352000
+seq threads=1 tile=- run=3 best=42 i=4956 j=24364 checksum=2531656974 time=2.388000
+seq threads=1 tile=- run=4 best=42 i=4956 j=24364 checksum=2531656974 time=5.735000
+seq threads=1 tile=- run=5 best=42 i=4956 j=24364 checksum=2531656974 time=1.454000

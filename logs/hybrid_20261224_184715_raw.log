@@ -1,0 +1,72 @@
+date: Thu, Dec 24, 2026  6:47:17 PM
+system: MINGW64_NT-10.0-26300 Altin 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
+compiler: g++.exe (Rev4, Built by MSYS2 project) 16.2.0
+ID=2 size=100000x90000 runs=5 pause=15 pinning=none
+reference: best=50 i=1637 j=64259 checksum=1330381162
+tune BH=2048 T=256 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=2.881567
+tune BH=4096 T=256 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=2.729183
+tune BH=8192 T=256 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=2.774937
+tune BH=2048 T=512 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=2.508258
+tune BH=4096 T=512 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=2.453738
+tune BH=8192 T=512 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=2.401703
+tune BH=8192 T=512 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=2.427126
+tune BH=4096 T=512 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=2.405321
+tune BH=2048 T=512 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=2.423615
+tune BH=8192 T=256 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=2.649753
+tune BH=4096 T=256 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=2.695409
+tune BH=2048 T=256 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=2.910318
+tune BH=2048 T=256 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=2.917752
+tune BH=4096 T=256 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=2.820012
+tune BH=8192 T=256 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=2.804988
+tune BH=2048 T=512 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=2.521091
+tune BH=4096 T=512 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=2.472957
+tune BH=8192 T=512 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=2.450714
+tune BH=8192 T=512 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=2.406470
+tune BH=4096 T=512 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=2.422519
+tune BH=2048 T=512 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=2.702445
+tune BH=8192 T=256 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=2.839185
+tune BH=4096 T=256 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=3.162388
+tune BH=2048 T=256 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=2.895007
+tune BH=2048 T=256 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=2.925324
+tune BH=4096 T=256 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=2.741196
+tune BH=8192 T=256 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=2.695059
+tune BH=2048 T=512 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=2.426826
+tune BH=4096 T=512 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=2.330584
+tune BH=8192 T=512 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=2.320367
+tune BH=2048 T=256 median=2.910318
+tune BH=4096 T=256 median=2.741196
+tune BH=8192 T=256 median=2.774937
+tune BH=2048 T=512 median=2.508258
+tune BH=4096 T=512 median=2.422519
+tune BH=8192 T=512 median=2.406470
+chosen: BH=8192 T=512
+mpi ranks=8 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=1.976678
+hybrid ranks=4 threads=2 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=2.530508
+hybrid ranks=2 threads=4 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=2.448907
+hybrid ranks=1 threads=8 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=2.472877
+mpi ranks=16 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=1.457210
+hybrid ranks=2 threads=8 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=1.725415
+hybrid ranks=2 threads=8 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=1.713213
+mpi ranks=16 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=1.438651
+hybrid ranks=1 threads=8 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=2.400272
+hybrid ranks=2 threads=4 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=2.428923
+hybrid ranks=4 threads=2 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=2.481049
+mpi ranks=8 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=2.056091
+mpi ranks=8 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=1.994576
+hybrid ranks=4 threads=2 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=2.474255
+hybrid ranks=2 threads=4 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=2.295966
+hybrid ranks=1 threads=8 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=2.409694
+mpi ranks=16 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=1.440181
+hybrid ranks=2 threads=8 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=1.744284
+hybrid ranks=2 threads=8 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=1.733733
+mpi ranks=16 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=1.463498
+hybrid ranks=1 threads=8 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=2.417688
+hybrid ranks=2 threads=4 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=2.292281
+hybrid ranks=4 threads=2 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=2.527360
+mpi ranks=8 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=2.003676
+mpi ranks=8 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=1.974230
+hybrid ranks=4 threads=2 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=2.403752
+hybrid ranks=2 threads=4 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=2.295111
+hybrid ranks=1 threads=8 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=2.427349
+mpi ranks=16 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=1.542958
+hybrid ranks=2 threads=8 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=1.742939

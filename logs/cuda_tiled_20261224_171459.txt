@@ -1,0 +1,35 @@
+name, driver_version, memory.total [MiB]
+Tesla T4, 580.82.07, 15360 MiB
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+flags: -O3 -std=c++17 -arch=sm_75
+N M = 100000 90000 T = 64 run 1: best=50 i=1637 j=64259 checksum=1330381162 time=1.738506
+N M = 100000 90000 T = 64 run 2: best=50 i=1637 j=64259 checksum=1330381162 time=1.693266
+N M = 100000 90000 T = 64 run 3: best=50 i=1637 j=64259 checksum=1330381162 time=1.693360
+N M = 100000 90000 T = 64 run 4: best=50 i=1637 j=64259 checksum=1330381162 time=1.692776
+N M = 100000 90000 T = 64 run 5: best=50 i=1637 j=64259 checksum=1330381162 time=1.693578
+N M = 100000 90000 T = 128 run 1: best=50 i=1637 j=64259 checksum=1330381162 time=0.844876
+N M = 100000 90000 T = 128 run 2: best=50 i=1637 j=64259 checksum=1330381162 time=0.848206
+N M = 100000 90000 T = 128 run 3: best=50 i=1637 j=64259 checksum=1330381162 time=0.844791
+N M = 100000 90000 T = 128 run 4: best=50 i=1637 j=64259 checksum=1330381162 time=0.848294
+N M = 100000 90000 T = 128 run 5: best=50 i=1637 j=64259 checksum=1330381162 time=0.844901
+N M = 100000 90000 T = 256 run 1: best=50 i=1637 j=64259 checksum=1330381162 time=0.496467
+N M = 100000 90000 T = 256 run 2: best=50 i=1637 j=64259 checksum=1330381162 time=0.496202
+N M = 100000 90000 T = 256 run 3: best=50 i=1637 j=64259 checksum=1330381162 time=0.498232
+N M = 100000 90000 T = 256 run 4: best=50 i=1637 j=64259 checksum=1330381162 time=0.497879
+N M = 100000 90000 T = 256 run 5: best=50 i=1637 j=64259 checksum=1330381162 time=0.499299
+N M = 100000 90000 T = 512 run 1: best=50 i=1637 j=64259 checksum=1330381162 time=0.382657
+N M = 100000 90000 T = 512 run 2: best=50 i=1637 j=64259 checksum=1330381162 time=0.382312
+N M = 100000 90000 T = 512 run 3: best=50 i=1637 j=64259 checksum=1330381162 time=0.382867
+N M = 100000 90000 T = 512 run 4: best=50 i=1637 j=64259 checksum=1330381162 time=0.383740
+N M = 100000 90000 T = 512 run 5: best=50 i=1637 j=64259 checksum=1330381162 time=0.382847
+N M = 100000 90000 T = 1024 run 1: best=50 i=1637 j=64259 checksum=1330381162 time=0.342862
+N M = 100000 90000 T = 1024 run 2: best=50 i=1637 j=64259 checksum=1330381162 time=0.343535
+N M = 100000 90000 T = 1024 run 3: best=50 i=1637 j=64259 checksum=1330381162 time=0.343964
+N M = 100000 90000 T = 1024 run 4: best=50 i=1637 j=64259 checksum=1330381162 time=0.345887
+N M = 100000 90000 T = 1024 run 5: best=50 i=1637 j=64259 checksum=1330381162 time=0.345135
+N M = 100000 90000 T = 2048 run 1: best=50 i=1637 j=64259 checksum=1330381162 time=0.371998
+N M = 100000 90000 T = 2048 run 2: best=50 i=1637 j=64259 checksum=1330381162 time=0.372814
+N M = 100000 90000 T = 2048 run 3: best=50 i=1637 j=64259 checksum=1330381162 time=0.373969
+N M = 100000 90000 T = 2048 run 4: best=50 i=1637 j=64259 checksum=1330381162 time=0.371866
+N M = 100000 90000 T = 2048 run 5: best=50 i=1637 j=64259 checksum=1330381162 time=0.373467

@@ -25,6 +25,7 @@ static void compute_block(const char* A, const char* B, const Params p,
                           int* row, int* col,
                           Best& best, uint32_t& checksum) {
     int diag_start = corner;
+    const int pair_score[2] = {p.mismatch, p.match};
     uint32_t sum = 0;
     Best local = best;
 
@@ -37,7 +38,7 @@ static void compute_block(const char* A, const char* B, const Params p,
 
         for (int j = 1; j <= w; j++) {
             const int up = row[j];
-            const int score = (a == B[j]) ? p.match : p.mismatch;
+            const int score = pair_score[a == B[j]];
             int h = 0;
             h = std::max(h, diag + score);
             h = std::max(h, up + p.gap);

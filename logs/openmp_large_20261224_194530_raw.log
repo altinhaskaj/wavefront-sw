@@ -1,0 +1,34 @@
+date: Thu, Dec 24, 2026  7:45:30 PM
+system: MINGW64_NT-10.0-26300 Altin 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
+compiler: g++.exe (Rev4, Built by MSYS2 project) 16.2.0
+N=100000 M=90000 ID=2 runs=5 pause=30 tile=1024
+threads=0 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=20.545000
+threads=1 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=7.674000
+threads=2 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=4.016000
+threads=4 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=2.072000
+threads=8 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=1.431000
+threads=16 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=1.345000
+threads=16 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=1.350000
+threads=8 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=1.507000
+threads=4 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=2.122000
+threads=2 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=3.983000
+threads=1 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=7.573000
+threads=0 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=8.317000
+threads=0 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=8.371000
+threads=1 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=9.066000
+threads=2 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=18.123000
+threads=4 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=6.643000
+threads=8 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=8.033000
+threads=16 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=9.433000
+threads=16 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=9.882000
+threads=8 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=9.886000
+threads=4 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=10.397000
+threads=2 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=19.680000
+threads=1 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=7.626000
+threads=0 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=8.255000
+threads=0 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=8.160000
+threads=1 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=9.237000
+threads=2 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=4.032000
+threads=4 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=2.089000
+threads=8 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=1.545000
+threads=16 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=1.323000

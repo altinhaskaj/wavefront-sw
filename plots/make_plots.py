@@ -119,7 +119,11 @@ seq = float(re.search(r"T_seq=([\d.]+)",
 mpi = {int(r["ranks"]): float(r["median_s"]) for r in s}
 hyb = min(float(r["median_s"]) for r in data if r["version"] == "hybrid" and r["workers"] == "16")
 best_t, best_o = min(tiled, key=tiled.get), min(opt, key=opt.get)
-table = [("Sequential", seq), ("MPI, 8 ranks", mpi[8]), ("MPI, 16 ranks", mpi[16]),
+omp = {(r["version"], int(r["threads"])): float(r["median_s"])
+       for r in rows("openmp_large_20261224_194530_summary.csv")}
+# The OpenMP speedup uses the sequential time from the same session.
+table = [("Sequential", seq), ("OpenMP tiled, 16 threads", omp["tiled", 16]),
+         ("MPI, 8 ranks", mpi[8]), ("MPI, 16 ranks", mpi[16]),
          ("Hybrid, 2 ranks x 8 threads", hyb), ("CUDA naive", naive),
          (f"CUDA tiled, T = {best_t}", tiled[best_t]),
          (f"CUDA optimized, T = {best_o}", opt[best_o])]

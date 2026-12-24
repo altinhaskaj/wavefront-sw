@@ -1,5 +1,6 @@
 version,median_s,gcups,speedup_vs_sequential
 "Sequential",8.004,1.12,1.0
+"OpenMP tiled, 16 threads",1.350,6.67,5.9
 "MPI, 8 ranks",2.115,4.26,3.8
 "MPI, 16 ranks",1.477,6.09,5.4
 "Hybrid, 2 ranks x 8 threads",1.734,5.19,4.6

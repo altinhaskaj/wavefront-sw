@@ -1,0 +1,20 @@
+name, driver_version, memory.total [MiB]
+Tesla T4, 580.82.07, 15360 MiB
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+flags: -O3 -std=c++17 -arch=sm_75
+N M = 20000 20000 run 1: best=42 i=6947 j=656 checksum=633536172 time=0.145686
+N M = 20000 20000 run 2: best=42 i=6947 j=656 checksum=633536172 time=0.101049
+N M = 20000 20000 run 3: best=42 i=6947 j=656 checksum=633536172 time=0.103601
+N M = 20000 20000 run 4: best=42 i=6947 j=656 checksum=633536172 time=0.103111
+N M = 20000 20000 run 5: best=42 i=6947 j=656 checksum=633536172 time=0.102072
+N M = 50000 50000 run 1: best=48 i=46300 j=7312 checksum=3945735290 time=0.288141
+N M = 50000 50000 run 2: best=48 i=46300 j=7312 checksum=3945735290 time=0.287623
+N M = 50000 50000 run 3: best=48 i=46300 j=7312 checksum=3945735290 time=0.289690
+N M = 50000 50000 run 4: best=48 i=46300 j=7312 checksum=3945735290 time=0.288600
+N M = 50000 50000 run 5: best=48 i=46300 j=7312 checksum=3945735290 time=0.288405
+N M = 100000 90000 run 1: best=50 i=1637 j=64259 checksum=1330381162 time=0.710658
+N M = 100000 90000 run 2: best=50 i=1637 j=64259 checksum=1330381162 time=0.698495
+N M = 100000 90000 run 3: best=50 i=1637 j=64259 checksum=1330381162 time=0.698576
+N M = 100000 90000 run 4: best=50 i=1637 j=64259 checksum=1330381162 time=0.768258
+N M = 100000 90000 run 5: best=50 i=1637 j=64259 checksum=1330381162 time=0.773803

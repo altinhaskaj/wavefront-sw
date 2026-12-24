@@ -1,0 +1,12 @@
+date: 12/24/2026 19:13:44  size and ID: 100000 90000 2
+sequential: processes=1 max_per_process_MB=6.0 total_MB=6.0
+    best=50 i=1637 j=64259 checksum=1330381162 time=8.636000
+openmp anti-diagonal, 4 threads: processes=1 max_per_process_MB=6.7 total_MB=6.7
+    best=50 i=1637 j=64259 checksum=1330381162 time=29.930000
+openmp tiled, 16 threads: processes=1 max_per_process_MB=6.5 total_MB=6.5
+    best=50 i=1637 j=64259 checksum=1330381162 time=2.286000
+mpi, 8 ranks: processes=8 max_per_process_MB=8.7 total_MB=69.6
+    best=50 i=1637 j=64259 checksum=1330381162 time=3.052464
+hybrid, 2 ranks x 4 threads: processes=2 max_per_process_MB=9.1 total_MB=18.2
+    best=50 i=1637 j=64259 checksum=1330381162 time=3.491762
+Log saved to logs/memory_20261224_191344.txt

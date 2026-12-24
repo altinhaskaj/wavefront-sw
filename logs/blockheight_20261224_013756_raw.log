@@ -1,0 +1,31 @@
+date: Thu, Dec 24, 2026  1:37:56 AM
+system: MINGW64_NT-10.0-26300 Altin 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
+compiler: g++.exe (Rev4, Built by MSYS2 project) 16.2.0
+N=100000 M=90000 ID=2 P=4 runs=5 pin=-affinity -affinity_layout seq:P
+alpha_us=0.3871 beta_ns_per_byte=0.1199 from logs/pingpong_20261224_010538.log
+seq run=1 best=50 i=1637 j=64259 checksum=1330381162 time=8.377000
+seq run=2 best=50 i=1637 j=64259 checksum=1330381162 time=8.287000
+seq run=3 best=50 i=1637 j=64259 checksum=1330381162 time=8.216000
+seq run=4 best=50 i=1637 j=64259 checksum=1330381162 time=8.159000
+seq run=5 best=50 i=1637 j=64259 checksum=1330381162 time=8.187000
+T_seq=8.216000 s  tc=0.912889 ns  predicted_best_Bh=25.1
+bh=4096 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=2.410162
+bh=4096 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=2.475528
+bh=4096 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=2.556059
+bh=4096 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=2.405015
+bh=4096 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=2.497141
+bh=1024 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=2.273139
+bh=1024 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=2.356410
+bh=1024 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=2.307570
+bh=1024 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=2.369278
+bh=1024 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=2.324495
+bh=128 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=2.316236
+bh=128 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=2.284407
+bh=128 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=2.417652
+bh=128 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=2.990150
+bh=128 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=3.176916
+bh=16 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=3.003608
+bh=16 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=2.944291
+bh=16 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=3.016759
+bh=16 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=3.012231
+bh=16 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=2.917318

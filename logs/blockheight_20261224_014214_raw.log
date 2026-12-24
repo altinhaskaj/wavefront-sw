@@ -1,0 +1,56 @@
+date: Thu, Dec 24, 2026  1:42:14 AM
+system: MINGW64_NT-10.0-26300 Altin 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
+compiler: g++.exe (Rev4, Built by MSYS2 project) 16.2.0
+N=100000 M=90000 ID=2 P=4 runs=5 pause=20 pin=-affinity -affinity_layout seq:P
+alpha_us=0.3871 beta_ns_per_byte=0.1199 from logs/pingpong_20261224_010538.log
+seq run=1 best=50 i=1637 j=64259 checksum=1330381162 time=8.145000
+seq run=2 best=50 i=1637 j=64259 checksum=1330381162 time=8.308000
+seq run=3 best=50 i=1637 j=64259 checksum=1330381162 time=8.266000
+seq run=4 best=50 i=1637 j=64259 checksum=1330381162 time=8.169000
+seq run=5 best=50 i=1637 j=64259 checksum=1330381162 time=8.099000
+T_seq=8.169000 s  tc=0.907667 ns  predicted_best_Bh=25.2
+bh=16 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=1.972796
+bh=32 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=1.974954
+bh=64 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=1.973005
+bh=128 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=1.985140
+bh=256 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=1.979424
+bh=512 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=2.044048
+bh=1024 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=2.092885
+bh=2048 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=2.184055
+bh=4096 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=2.314311
+bh=4096 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=2.229919
+bh=2048 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=2.112016
+bh=1024 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=2.057613
+bh=512 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=2.195642
+bh=256 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=2.004119
+bh=128 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=1.965748
+bh=64 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=1.958394
+bh=32 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=1.987491
+bh=16 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=1.965638
+bh=16 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=1.956997
+bh=32 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=1.979860
+bh=64 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=2.000546
+bh=128 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=2.024029
+bh=256 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=2.048183
+bh=512 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=2.018737
+bh=1024 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=2.040049
+bh=2048 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=2.146760
+bh=4096 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=2.244455
+bh=4096 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=2.431499
+bh=2048 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=2.097964
+bh=1024 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=2.048763
+bh=512 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=2.030590
+bh=256 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=2.132105
+bh=128 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=2.019810
+bh=64 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=2.018044
+bh=32 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=2.006086
+bh=16 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=2.034165
+bh=16 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=1.985131
+bh=32 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=2.006874
+bh=64 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=2.015743
+bh=128 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=1.997453
+bh=256 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=2.018891
+bh=512 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=2.008891
+bh=1024 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=2.049024
+bh=2048 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=2.104955
+bh=4096 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=2.392584

@@ -1,0 +1,88 @@
+date: Thu, Dec 24, 2026  2:56:26 AM
+system: MINGW64_NT-10.0-26300 Altin 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
+compiler: g++.exe (Rev4, Built by MSYS2 project) 16.2.0
+physical cores: 10
+ID=2 BH=64 runs=5 pause=20 strong=100000x90000 weak=50000x(40000*P)
+seq run=1 best=50 i=1637 j=64259 checksum=1330381162 time=12.245000
+seq run=2 best=50 i=1637 j=64259 checksum=1330381162 time=11.751000
+seq run=3 best=50 i=1637 j=64259 checksum=1330381162 time=11.656000
+seq run=4 best=50 i=1637 j=64259 checksum=1330381162 time=11.746000
+seq run=5 best=50 i=1637 j=64259 checksum=1330381162 time=11.647000
+T_seq=11.746000 s
+reference weak P=1 best=48 i=46300 j=7312 checksum=3160996334 time=0.456000
+reference weak P=2 best=50 i=1637 j=64259 checksum=2024547684 time=0.855000
+reference weak P=4 best=50 i=1637 j=64259 checksum=4048524206 time=1.631000
+reference weak P=6 best=50 i=1637 j=64259 checksum=1771327734 time=2.540000
+reference weak P=8 best=52 i=13466 j=297882 checksum=3799464766 time=3.243000
+reference weak P=10 best=52 i=13466 j=297882 checksum=1507294494 time=4.000000
+reference weak P=16 best=52 i=13466 j=297882 checksum=3268985442 time=6.373000
+strong P=1 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=11.033476
+weak P=1 run=1 best=48 i=46300 j=7312 checksum=3160996334 time=2.519592
+strong P=2 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=6.358824
+weak P=2 run=1 best=50 i=1637 j=64259 checksum=2024547684 time=2.980408
+strong P=4 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=3.657478
+weak P=4 run=1 best=50 i=1637 j=64259 checksum=4048524206 time=2.816033
+strong P=6 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=10.293430
+weak P=6 run=1 best=50 i=1637 j=64259 checksum=1771327734 time=8.334601
+strong P=8 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=2.886724
+weak P=8 run=1 best=52 i=13466 j=297882 checksum=3799464766 time=4.982179
+strong P=10 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=2.464067
+weak P=10 run=1 best=52 i=13466 j=297882 checksum=1507294494 time=5.114567
+strong P=16 run=1 best=50 i=1637 j=64259 checksum=1330381162 time=2.278702
+weak P=16 run=1 best=52 i=13466 j=297882 checksum=3268985442 time=6.766940
+strong P=16 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=2.239326
+weak P=16 run=2 best=52 i=13466 j=297882 checksum=3268985442 time=6.771036
+strong P=10 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=2.494088
+weak P=10 run=2 best=52 i=13466 j=297882 checksum=1507294494 time=5.347943
+strong P=8 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=2.882900
+weak P=8 run=2 best=52 i=13466 j=297882 checksum=3799464766 time=4.961933
+strong P=6 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=3.051156
+weak P=6 run=2 best=50 i=1637 j=64259 checksum=1771327734 time=3.822520
+strong P=4 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=3.399353
+weak P=4 run=2 best=50 i=1637 j=64259 checksum=4048524206 time=3.070058
+strong P=2 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=5.836744
+weak P=2 run=2 best=50 i=1637 j=64259 checksum=2024547684 time=2.693909
+strong P=1 run=2 best=50 i=1637 j=64259 checksum=1330381162 time=11.321128
+weak P=1 run=2 best=48 i=46300 j=7312 checksum=3160996334 time=2.598533
+strong P=1 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=11.197578
+weak P=1 run=3 best=48 i=46300 j=7312 checksum=3160996334 time=2.510685
+strong P=2 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=6.635499
+weak P=2 run=3 best=50 i=1637 j=64259 checksum=2024547684 time=2.704724
+strong P=4 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=3.625324
+weak P=4 run=3 best=50 i=1637 j=64259 checksum=4048524206 time=3.219201
+strong P=6 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=3.195791
+weak P=6 run=3 best=50 i=1637 j=64259 checksum=1771327734 time=4.142654
+strong P=8 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=2.741009
+weak P=8 run=3 best=52 i=13466 j=297882 checksum=3799464766 time=4.852885
+strong P=10 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=2.364320
+weak P=10 run=3 best=52 i=13466 j=297882 checksum=1507294494 time=5.025046
+strong P=16 run=3 best=50 i=1637 j=64259 checksum=1330381162 time=2.238298
+weak P=16 run=3 best=52 i=13466 j=297882 checksum=3268985442 time=6.432006
+strong P=16 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=1.887071
+weak P=16 run=4 best=52 i=13466 j=297882 checksum=3268985442 time=6.419091
+strong P=10 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=2.289022
+weak P=10 run=4 best=52 i=13466 j=297882 checksum=1507294494 time=5.349290
+strong P=8 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=2.984379
+weak P=8 run=4 best=52 i=13466 j=297882 checksum=3799464766 time=4.930849
+strong P=6 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=3.581932
+weak P=6 run=4 best=50 i=1637 j=64259 checksum=1771327734 time=4.030272
+strong P=4 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=4.929495
+weak P=4 run=4 best=50 i=1637 j=64259 checksum=4048524206 time=3.156982
+strong P=2 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=6.404234
+weak P=2 run=4 best=50 i=1637 j=64259 checksum=2024547684 time=2.975703
+strong P=1 run=4 best=50 i=1637 j=64259 checksum=1330381162 time=11.211257
+weak P=1 run=4 best=48 i=46300 j=7312 checksum=3160996334 time=2.498180
+strong P=1 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=11.396988
+weak P=1 run=5 best=48 i=46300 j=7312 checksum=3160996334 time=2.560980
+strong P=2 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=6.128884
+weak P=2 run=5 best=50 i=1637 j=64259 checksum=2024547684 time=2.677189
+strong P=4 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=4.106888
+weak P=4 run=5 best=50 i=1637 j=64259 checksum=4048524206 time=4.119530
+strong P=6 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=3.064411
+weak P=6 run=5 best=50 i=1637 j=64259 checksum=1771327734 time=4.329416
+strong P=8 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=2.790689
+weak P=8 run=5 best=52 i=13466 j=297882 checksum=3799464766 time=4.407819
+strong P=10 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=2.340426
+weak P=10 run=5 best=52 i=13466 j=297882 checksum=1507294494 time=5.151717
+strong P=16 run=5 best=50 i=1637 j=64259 checksum=1330381162 time=1.801984
+weak P=16 run=5 best=52 i=13466 j=297882 checksum=3268985442 time=6.407283

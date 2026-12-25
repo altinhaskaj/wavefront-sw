@@ -100,3 +100,11 @@ benchmarks.
 
 Needs Python with matplotlib. It reads the logs and writes the plots and
 `plots/summary.csv`.
+
+## Makefile
+
+    make          # builds all CPU versions into build/
+    make cuda     # builds the three CUDA kernels (needs nvcc)
+
+On Windows with MSYS2 the command is `mingw32-make`. Install it with
+`pacman -S mingw-w64-ucrt-x86_64-make`.
